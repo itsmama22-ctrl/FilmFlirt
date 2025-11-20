@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FilmFlirt Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #FF6B6B 0%, #9466DE 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #FF6B6B;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        h2 {
+            color: #9466DE;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+            border-bottom: 2px solid #FF6B6B;
+            padding-bottom: 10px;
+        }
+        .contact-box {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 4px solid #FF6B6B;
+        }
+        .contact-box strong {
+            color: #9466DE;
+        }
+        .faq-item {
+            margin: 20px 0;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+        .faq-question {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        .faq-answer {
+            color: #666;
+            line-height: 1.8;
+        }
+        .privacy-link {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 24px;
+            background: #9466DE;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background 0.3s;
+        }
+        .privacy-link:hover {
+            background: #7a4fb8;
+        }
+        ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+        li {
+            margin: 8px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>FilmFlirt Support</h1>
+        <p class="subtitle">Welcome to the official support page for FilmFlirt. We are here to help you discover your next favorite movie or TV series. If you run into issues or have questions, please review the sections below.</p>
+
+        <h2>Contact</h2>
+        <div class="contact-box">
+            <strong>Email:</strong> <a href="mailto:medlbouhssini@gmail.com">medlbouhssini@gmail.com</a>
+        </div>
+
+        <h2>Common Questions</h2>
+
+        <div class="faq-item">
+            <div class="faq-question">How do I discover movies and TV series?</div>
+            <div class="faq-answer">
+                FilmFlirt uses a swipe-based interface similar to dating apps:
+                <ul>
+                    <li><strong>Swipe Right</strong> or tap the ❤️ button to add a movie to your watchlist</li>
+                    <li><strong>Swipe Left</strong> or tap the ✖️ button to pass on a movie</li>
+                    <li>Tap <strong>"More Info"</strong> to see detailed information about a movie</li>
+                    <li>Use the <strong>filter icon</strong> (top right) to customize your preferences</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Why do I see ads in the app?</div>
+            <div class="faq-answer">
+                FilmFlirt uses Google AdMob to keep the app free. You may see:
+                <ul>
+                    <li><strong>App-Open Ads:</strong> Shown when you first launch the app (once every 4 hours)</li>
+                    <li><strong>Interstitial Ads:</strong> Full-screen ads shown periodically as you use the app</li>
+                </ul>
+                Ads help support the development and maintenance of the app, allowing us to keep FilmFlirt free for everyone.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">How do I customize my movie preferences?</div>
+            <div class="faq-answer">
+                You can customize your preferences in several ways:
+                <ul>
+                    <li>Go to <strong>Settings</strong> (gear icon in the bottom tab bar)</li>
+                    <li>Select <strong>Languages</strong> to choose which languages you want to see</li>
+                    <li>Select <strong>Genres</strong> to filter by your favorite genres</li>
+                    <li>Adjust the <strong>minimum rating</strong> slider</li>
+                    <li>Toggle <strong>Movies</strong> and/or <strong>Series</strong> on/off</li>
+                    <li>Use the <strong>filter icon</strong> on the home screen for quick adjustments</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Where is my watchlist stored?</div>
+            <div class="faq-answer">
+                Your watchlist is stored locally on your device using UserDefaults. This means:
+                <ul>
+                    <li>Your watchlist is private and secure</li>
+                    <li>No internet connection required to view your saved movies</li>
+                    <li>Deleting the app will permanently remove your watchlist</li>
+                    <li>We don't have access to your watchlist data</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">How does the app find movies?</div>
+            <div class="faq-answer">
+                FilmFlirt uses The Movie Database (TMDb) API to fetch movie and TV series information. The app:
+                <ul>
+                    <li>Fetches popular movies and TV series based on your preferences</li>
+                    <li>Uses your selected languages, genres, and rating filters</li>
+                    <li>Randomizes results to give you fresh content each time</li>
+                    <li>Remembers movies you've already seen to avoid repetition</li>
+                </ul>
+                If no movies match your filters, the app automatically relaxes the filters to ensure you always have content to discover.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">No movies are loading. What should I do?</div>
+            <div class="faq-answer">
+                If you're not seeing any movies:
+                <ul>
+                    <li>Check your internet connection</li>
+                    <li>Make sure at least one content type (Movies or Series) is enabled in Settings</li>
+                    <li>Try adjusting your filters - they might be too restrictive</li>
+                    <li>Use the "Reset Preferences" option in Settings to start fresh</li>
+                    <li>Restart the app</li>
+                </ul>
+                If issues persist, contact support with details about the error.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Can I use the app offline?</div>
+            <div class="faq-answer">
+                You can view your watchlist offline. However, discovering new movies requires an internet connection to fetch data from The Movie Database (TMDb) API.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">How do I remove a movie from my watchlist?</div>
+            <div class="faq-answer">
+                To remove a movie from your watchlist:
+                <ul>
+                    <li>Go to the <strong>Watchlist</strong> tab (heart icon)</li>
+                    <li>Tap on the movie you want to remove</li>
+                    <li>Tap the <strong>"Remove from Watchlist"</strong> button</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">What does "Reset Preferences" do?</div>
+            <div class="faq-answer">
+                The "Reset Preferences" option in Settings will:
+                <ul>
+                    <li>Reset all your preferences to default (languages, genres, rating, etc.)</li>
+                    <li>Clear your entire watchlist</li>
+                    <li>Clear your discovery history</li>
+                    <li>Reset onboarding status (you'll go through onboarding again)</li>
+                </ul>
+                <strong>Warning:</strong> This action cannot be undone. Use it only if you want a completely fresh start.
+            </div>
+        </div>
+
+        <h2>Privacy</h2>
+        <div class="faq-item">
+            <div class="faq-answer">
+                FilmFlirt does not collect personal data. All preferences and watchlist data are stored locally on your device. We use Google AdMob for advertising, which may collect anonymous data to display relevant ads. 
+                <br><br>
+                <a href="privacy.html" class="privacy-link">View FilmFlirt's full privacy policy here</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
